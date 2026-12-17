@@ -3,12 +3,13 @@ title: "O projeto desfazer: A amizade que mudou nossa forma de pensar — Michae
 metadate: "hide"
 categories: [ livro, não-ficção, michael-lewis ]
 cloudinary: "p/projeto-desfazer-a-amizade-que-mudou-nossa-forma-de-pensar.jpg"
-visit: http://go.crisdias.com/7sd
-finalurl: http://go.crisdias.com/7sd
+visit: https://www.amazon.com.br/dp/B07255MB13?tag=crisdiascom-20
+finalurl: https://www.amazon.com.br/dp/B07255MB13?tag=crisdiascom-20
 verb: Leia
-permalink: /o-projeto-desfazer-a-amizade-que-mudou-nossa-forma-de-pensar/
 permalink: /o-projeto-desfazer-a-amizade-que-mudou-nossa-forma-de-pensar
-short: "Michael Lewis fazendo o que faz de melhor: contar histórias envolventes de pessoas incríveis. Desta vez, como os israelenses Amos Tversky e Daniel Kahneman revolucionaram não só a psicologia, mas também a economia — com Kahneman eventualmente recebendo o Nobel na área."
-date: 2023-08-25 10:37:57
+short: ""
+date: 2026-12-16 17:40:00
 ---
-Michael Lewis fazendo o que faz de melhor: contar histórias envolventes de pessoas incríveis. Desta vez, como os israelenses Amos Tversky e Daniel Kahneman revolucionaram não só a psicologia, mas também a economia — com Kahneman eventualmente recebendo o Nobel na área.
+Quando eu crescer quero escrever que nem o Michael Lewis, um dos meus autores favoritos e “O projeto desfazer” é ó, 😘👌 — está em oferta no Kindle por menos de cinco cruzeiros.
+
+É a história de dois psicólogos que ganharam o Nobel de Economia. Bom, pelo menos um deles. O livro conta a história do trabalho que os dois fizeram juntos para entender como a gente toma decisões (spoiler: usar a lógica é raro) e também fala da amizade dos dois.
